@@ -1,6 +1,6 @@
-import { getVertexAI, getGenerativeModel, Part } from 'firebase/vertexai'
+import { getVertexAI, getGenerativeModel, type Part } from 'firebase/vertexai'
 import app from './firebase'
-import { geminiResponseSchema, ReportAI, reportAISchema } from './aiSchema'
+import { geminiResponseSchema, reportAISchema, type ReportAI } from './aiSchema'
 
 const vertexAI = getVertexAI(app)
 

@@ -1,4 +1,4 @@
-import { Timestamp, GeoPoint } from 'firebase/firestore'
+import { Timestamp } from 'firebase/firestore'
 
 export type Role = 'citizen' | 'ngo' | 'admin'
 
@@ -37,6 +37,9 @@ export type NgoProfile = {
 export type ReportStatus = 'submitted' | 'under_review' | 'dispatched' | 'resolved' | 'rejected'
 
 export type ReportUrgency = 'low' | 'medium' | 'high'
+export type Urgency = ReportUrgency
+export type ReportCategory = 'animal_welfare' | 'person_welfare' | 'community_need'
+export type LatLng = { lat: number; lng: number }
 
 export type GeoLocation = {
   lat: number
@@ -77,7 +80,15 @@ export type Report = {
   resolvedAt: Timestamp | null
 }
 
-export type HelpLocationType = 'hospital' | 'shelter' | 'food_bank' | 'police' | 'fire_station' | 'relief_camp'
+export type HelpLocationType =
+  | 'hospital'
+  | 'shelter'
+  | 'food_bank'
+  | 'police'
+  | 'fire_station'
+  | 'relief_camp'
+  | 'animal_rescue'
+  | 'community_kitchen'
 
 export type HelpLocation = {
   id?: string

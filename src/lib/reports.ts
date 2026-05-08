@@ -1,5 +1,6 @@
 import { writeBatch, doc, serverTimestamp, getDoc } from 'firebase/firestore'
-import { db, collections } from './firebase'
+import { db } from './firebase'
+import { collections } from './db'
 import { classifyReport } from './gemini'
 import { findNearestNgo, getGeohash } from './geo'
 import type { Report, ReportStatus, NgoProfile } from '@/types'
